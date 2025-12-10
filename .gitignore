@@ -1,0 +1,20 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.pytest_cache
+htmlcov/
+.coverage
+
+# Virtual environments
+.venv
+
+# Application data
+downloads/
+tomcat_versions.json
+
+# Environment variables
+.env
